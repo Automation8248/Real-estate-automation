@@ -1,0 +1,501 @@
+lead_id,name,phone,email,city,country,type,notes
+5ff17422-baa7-4252-b7e2-402ba9b718b8,Owner 8641,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+e701f3dd-400f-4e2a-b183-bd3eb0201037,Owner 3049,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+b133b049-5b38-473b-aa8f-65416554b411,Owner 9279,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+434f094c-9f2b-4d56-b821-87b362c2f0b5,Owner 6261,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+32da3ae8-f7a2-45be-a68a-8927d1cd6632,Owner 2542,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8f5b0c71-847f-40f2-91b1-e0021be65f9b,Owner 7202,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+08af6623-43ba-4768-8cbd-4e79590b4acf,Owner 6177,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+4d816c94-ccfd-460a-9761-a18680ac092e,Owner 4342,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+7f4b5051-389b-410b-887b-8345160a2f11,Owner 2485,+91XXXXXXXXXX,,London,IN,Seller,Generated
+b56674a1-3e70-47ff-9aa6-b1e53c9780e2,Owner 335,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+0824be3c-0c85-4d31-960a-e5064f076719,Owner 1292,+91XXXXXXXXXX,,London,IN,Seller,Generated
+d57e33e4-099e-4d81-a8e1-d698a3579a2f,Owner 1732,+91XXXXXXXXXX,,London,IN,Seller,Generated
+53ac8388-8b06-4b40-bfff-e8b13afd98dc,Owner 800,+91XXXXXXXXXX,,London,IN,Seller,Generated
+9a10aae9-9377-4789-9b4d-3cb77aa091b6,Owner 5516,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b0d01be7-a8d8-43a7-a561-91a6e8667548,Owner 2108,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+d6685673-ab47-43e8-b641-9955ee9b6b3a,Owner 2142,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+ed2b07eb-eb66-437f-b741-8d0a5dd8c795,Owner 2827,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+e01e68c5-0fe3-4c64-a529-c09ace08b010,Owner 1254,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+350aaef0-66d1-4e13-a2bb-e7dc98ed5250,Owner 9253,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+a3bfc1ff-571c-44c8-b937-76e1c974881f,Owner 7253,+91XXXXXXXXXX,,London,IN,Seller,Generated
+d2504808-08e9-42a3-bed9-d2f86b986296,Owner 9731,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+9958318a-1f62-44bd-b96d-bc9017b76b8a,Owner 3057,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+68d60a46-657c-4118-8f84-24d45ab9b9b8,Owner 5113,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d662ae83-391b-4d31-9cd7-d2e64fac3bd3,Owner 4727,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+4319c82b-8d2b-41ad-856b-b8a74e648633,Owner 9653,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b3b41a6e-f3e3-49a9-af65-03f61ca6a1df,Owner 2093,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+dc13a709-722b-4b71-9315-59ca4597e95a,Owner 5535,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+dcb53169-fb71-4de2-8b81-cd9373c17784,Owner 3907,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+0ed018c9-4f5c-4431-b15d-c68fdd530b7f,Owner 2282,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+754e2a2d-b0f0-4857-9766-bd0a981560bd,Owner 6596,+91XXXXXXXXXX,,London,IN,Seller,Generated
+9d49ca55-259b-4f14-b10d-6a9b8c6dfabb,Owner 9954,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+6d584c18-7cbf-458e-a54e-fbb61dfcfb2a,Owner 7679,+91XXXXXXXXXX,,London,IN,Seller,Generated
+fee0c45d-5afa-4021-a90c-88b07cc3125b,Owner 1888,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b027f903-8585-4508-80ef-4f888eee906e,Owner 8358,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+ebfae0aa-8110-4f2a-a359-8c610a2fecf4,Owner 581,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b1674d2d-622b-416d-a0da-9cb52c1b8365,Owner 1769,+91XXXXXXXXXX,,London,IN,Seller,Generated
+db091d2c-0ddc-489e-9ed5-9442af9879e0,Owner 9052,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c7d03ebd-9257-47a9-8b3f-b8b3aaabd717,Owner 9331,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+95377b0a-12d0-4026-853b-c96fef890c85,Owner 5977,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+af6e9283-c99a-4056-b9d2-fda11e47ed7c,Owner 7516,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+dee36857-a047-465e-9cda-52aa11a5b2e7,Owner 4478,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+127529a7-2e13-4717-9bbe-e082321940e4,Owner 5632,+91XXXXXXXXXX,,London,IN,Seller,Generated
+75d6ebb4-bfb5-43bc-8542-0723d82c5351,Owner 8163,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8bd94ce1-fe95-4017-b82b-3741fc6b2d08,Owner 2427,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5cef963d-3910-4a18-8c5b-18ab8219e852,Owner 747,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+745c13fa-cfe7-4ff0-8130-df68a4544475,Owner 4087,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+101f5a95-5f56-4e9b-aa92-df6d109b15a8,Owner 5910,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+7ad74aec-f26d-411b-94c0-d9f6c107d13c,Owner 5649,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+b4e4b520-7b0a-4171-8c36-cb3f924d5fd7,Owner 4827,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+037fa518-63d8-4b96-b0f3-d1d4be74c3bc,Owner 5636,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+01510cc3-7241-42e7-8416-aa4c084c2433,Owner 1883,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+ee0590c7-5e49-45ef-a807-ca9c86b77558,Owner 2509,+91XXXXXXXXXX,,London,IN,Seller,Generated
+5150614d-09cf-4de3-8bb9-f06e67c3a184,Owner 1891,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+c21fd34a-5428-4295-8cd2-0366687aaeda,Owner 7893,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+512ffb61-91d2-4ef8-8865-45889d8413f0,Owner 629,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6054e00a-d7bc-4ff6-bc18-c1128ad5b9b8,Owner 6754,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b397b584-1717-4126-9533-d0908c0ac0e2,Owner 3591,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+eb1649d3-9e8b-40f9-befc-6b9ebbf47d09,Owner 9977,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+3da40899-2712-4bf7-9b59-182d346042f1,Owner 2165,+91XXXXXXXXXX,,London,IN,Seller,Generated
+755e8165-f371-4d07-878a-522f3320c0fe,Owner 3103,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+285c89ea-a328-429c-95a6-e1d639d09fd2,Owner 2280,+91XXXXXXXXXX,,London,IN,Seller,Generated
+552eede6-1abb-4e25-91b3-967763916402,Owner 2196,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+bcf73036-e0f0-4d15-b8d1-2378afdd8a3f,Owner 9926,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+693a9ed5-9091-4921-b548-0a16787ddab1,Owner 4616,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+26a4c8e1-f222-4964-95a8-0168dfffc40f,Owner 4302,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+8b04c9c4-41ae-4d48-a9fd-5cd0c2f5d5fb,Owner 9702,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5c1f22d8-2746-4390-8776-6c331e572b14,Owner 9702,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+33e9b088-4299-4cb3-9a28-bc5260a1a218,Owner 9067,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+675cd903-f16d-453a-8c51-3360fbe8843a,Owner 6662,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+67e9c160-b8c0-4a10-8f58-40e905e72c43,Owner 8185,+91XXXXXXXXXX,,London,IN,Seller,Generated
+adebb024-1b25-4674-8133-981044388292,Owner 2317,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+452c40a0-e70f-4e19-b485-645f586854a8,Owner 1253,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+49064469-97c4-41c4-b74f-df0d1c0362a4,Owner 6593,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d55673e2-b585-4090-a3b1-249ecd07002c,Owner 7602,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d0afa47c-f311-4952-be67-2da1d027fb7f,Owner 129,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+a11eda63-3ed0-452a-9e0a-8e1a6a4cdb40,Owner 4761,+91XXXXXXXXXX,,London,IN,Seller,Generated
+0791528d-8717-47ff-86ed-3b41fd5bce78,Owner 3152,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+fa45744b-e4de-47f6-8206-538796939c32,Owner 4598,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c2637f06-e3f5-4b02-b7c5-91416d05f14d,Owner 5755,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+1e38a8c2-bf06-4323-8d31-de795ea36149,Owner 7144,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+99cb9b58-6648-4c53-8490-fb5db10ec280,Owner 2432,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+9b357c14-2dc3-46a1-98fe-70c20cdf5635,Owner 2309,+91XXXXXXXXXX,,London,IN,Seller,Generated
+9da9fe10-721e-48d2-a8bd-dcc89ab709e0,Owner 1925,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5704d822-e93e-411c-b862-238356e8967b,Owner 8526,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+a3c80895-b2c6-4cc3-8805-d8db8b17c1a5,Owner 345,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+71a3e966-389b-4fa7-9918-c1e58a8dd2ae,Owner 6675,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+e953bf54-ee1e-4efe-8acd-6ca0fc60c078,Owner 2459,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+d6f786b1-a730-43ab-bd3b-778e5104c29b,Owner 4765,+91XXXXXXXXXX,,London,IN,Seller,Generated
+0ca80eb7-d2c4-45d1-b62f-b67f66944e16,Owner 7236,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+823ac68b-2f36-467d-bcdf-33f810d06511,Owner 8494,+91XXXXXXXXXX,,London,IN,Seller,Generated
+f9c3fa7f-c504-42a9-bcef-f46a86312589,Owner 3074,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+14410086-92e3-4378-a78b-55b0816c83b3,Owner 2085,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+97a36722-d429-4a30-b2c7-35f385795316,Owner 7222,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+f7580c12-9463-48f4-9a74-987aced882fb,Owner 6470,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+55f896a1-b84f-4c06-86e4-73633f04f3ef,Owner 6871,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+83e8c1c9-dc76-46fe-bb4e-507213b6e4db,Owner 1457,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+bbe049e1-afa3-482e-a9a9-7c287d5cf3dc,Owner 3036,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+c1f96246-9455-480a-a399-35e621483a49,Owner 7835,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+172c3c42-5a69-4ae7-8ce5-73c3cb99af11,Owner 9892,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+a74ffbd1-0c85-4ca9-b32f-c15316b75338,Owner 1248,+91XXXXXXXXXX,,London,IN,Seller,Generated
+af9dc27c-5875-4c6f-b76d-66de0171566c,Owner 6342,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+51945916-0daf-47b7-b510-91d10190023e,Owner 9893,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+02fcc45f-ae15-4086-b9d5-392398231f9a,Owner 4921,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d25681c6-c185-4532-96a4-0790bfd91f7d,Owner 1258,+91XXXXXXXXXX,,London,IN,Seller,Generated
+92e2da6b-54ed-4d2b-8f37-8550fc9ef6dc,Owner 3455,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+48e6f611-d952-4c3c-b029-de3431f0ee95,Owner 2003,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+4eb245c3-773a-4401-a218-8beeb0c99a6a,Owner 4027,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+9b48fac8-63bc-4f3e-a8b1-42ce116f654d,Owner 5173,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+0c44c389-6f08-4099-9ff8-5bf21e31d04b,Owner 3627,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8568736f-eb8f-4729-bf3e-9792bd03c4e2,Owner 7218,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c450ede8-745c-43c6-b9c6-915e1536c481,Owner 9545,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+56110b7b-82d1-4823-8305-e982d1776ab3,Owner 6775,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+27c86012-f59d-4900-abaf-1a60f2f3939b,Owner 1033,+91XXXXXXXXXX,,London,IN,Seller,Generated
+21e80d71-03d2-4d95-b45c-795d21531271,Owner 9117,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+01357f59-b21f-4c6e-98eb-c6d0c77a1261,Owner 4241,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8c954ac3-7404-4bba-9a10-f10af17eb330,Owner 9688,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+a40e6318-ca9f-4ec0-b35d-37e6d1fbf42f,Owner 7098,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+ac9970be-facf-40d8-b97d-921fa0a8d487,Owner 5358,+91XXXXXXXXXX,,London,IN,Seller,Generated
+4dff13e0-130a-41e8-ba93-4df7fefca297,Owner 3167,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+77a6714a-ec8f-478f-b71c-87201fdda65e,Owner 6082,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5d68262a-0bd0-478a-853f-4d165cfd6860,Owner 4923,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+3a4277fb-a769-4ae3-8ef0-5af7d3b119ae,Owner 9321,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4c27b308-2283-4d8d-9837-8e270d3ef773,Owner 4070,+91XXXXXXXXXX,,London,IN,Seller,Generated
+6e780972-8c93-4fd1-bf8e-18e3b3c57cb3,Owner 6287,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+19bd9807-1dcb-4a44-995e-19a3f6d726bc,Owner 4408,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+efaf4390-f3ba-408c-bef4-845816bbf42c,Owner 290,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+9da6194c-d171-447a-b6a1-56f42c67bc25,Owner 2985,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+3ef6c53f-696d-45ca-aa5d-4eabd685f49e,Owner 1645,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+8f3cc5ff-83b5-4068-8d95-6f0c85a24a60,Owner 1468,+91XXXXXXXXXX,,London,IN,Seller,Generated
+4223ddd4-ea69-4140-be40-a5934676d569,Owner 3525,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+82714fc8-51bc-458f-87f9-24b657cae0af,Owner 3528,+91XXXXXXXXXX,,London,IN,Seller,Generated
+afa64072-1d26-4be0-bb3c-c6f85ab89139,Owner 4906,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+2061b2b1-f498-4f20-97eb-af25693cd233,Owner 2707,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c213fc68-510a-47e7-aa86-2073f3a95881,Owner 5299,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+5415b58d-cbd0-44a6-bbc0-d84ecb067288,Owner 17,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+98c3cb4c-f58e-41c7-925c-93f9d6c36187,Owner 880,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+c843a3b5-8e11-4135-b000-ec2e1791e1c1,Owner 9076,+91XXXXXXXXXX,,London,IN,Seller,Generated
+d87a4aa9-947d-4c4e-a87b-36965c88ecce,Owner 2911,+91XXXXXXXXXX,,London,IN,Seller,Generated
+e12c3328-11c3-4b30-aac2-516b0b30dcad,Owner 9634,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d5df8ee7-fb6d-49ee-a87f-08b39727d525,Owner 809,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+babf82f4-1d83-4ffb-b3f0-2906ed2d5016,Owner 7779,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+68acf98f-b0c5-4c7c-a0c0-75ce7fe4e3ca,Owner 7537,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+09f40f89-b1cc-4fa1-bae7-d16e2cfc0c85,Owner 6077,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+4b767402-8814-4717-9ba9-e9222be96f72,Owner 4994,+91XXXXXXXXXX,,London,IN,Seller,Generated
+e6e09b9b-d822-41d6-9a1b-709cf823a6eb,Owner 1882,+91XXXXXXXXXX,,London,IN,Seller,Generated
+548ed45d-7120-459d-9f2b-6449fe2b9723,Owner 2821,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+1f1cd13b-b5dc-45b1-b50e-9e652b1cb8e7,Owner 4234,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+68208e3c-7247-44aa-bf6a-5ca4964a2deb,Owner 9196,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8b59cc37-16ca-4801-a915-ca533ab83cee,Owner 2094,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+92446eaf-9c39-4ae2-b76c-f812d1d2f373,Owner 5295,+91XXXXXXXXXX,,London,IN,Seller,Generated
+afe67651-61c4-48ba-a028-2ed84265f02d,Owner 179,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+fd6db4e3-0f9f-4f6d-8cbe-b3af334bd5a8,Owner 9448,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+813b7327-b5d0-4e5c-baaa-ef39c68fd040,Owner 4644,+91XXXXXXXXXX,,London,IN,Seller,Generated
+01a21838-875d-46f1-a131-080fd3d0b168,Owner 7435,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+51f8fe48-ca65-472c-8f5e-18af58ceead7,Owner 5432,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+dad6eb2e-a42b-40bc-89c7-a5a7da4dd88c,Owner 789,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+23128be5-e0be-4362-9d0c-f7d2fe4beebc,Owner 4557,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+2228f7b0-c03f-4547-a775-0a0be2d87bd6,Owner 4989,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+64bdd4e2-f17e-4e42-9775-18e87442232f,Owner 8995,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+df02ff0e-25dd-43ce-8a1e-70a64f0b178c,Owner 8472,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+bc476727-2cf9-4b1f-a9db-2b564dc70472,Owner 9623,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+992b4b76-6165-4815-a54e-361900128d46,Owner 4582,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+5a0e5b6f-69a3-40da-93a4-806deb143c6c,Owner 608,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+88f19204-f722-4c92-94e8-07d7af258fff,Owner 7654,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+0f08473d-e8b6-4f67-a2a1-dda118c14ee9,Owner 1373,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+d324e7b6-69d3-4333-9ced-c4f21db03a3b,Owner 7205,+91XXXXXXXXXX,,London,IN,Seller,Generated
+b33c8933-bd88-4d96-8df7-72a1d01393fa,Owner 9308,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+745d6a9e-b73b-4fc7-8b68-a10a125f9b79,Owner 3750,+91XXXXXXXXXX,,London,IN,Seller,Generated
+445d78ec-e4a0-4baa-9171-60cc35ccd259,Owner 1619,+91XXXXXXXXXX,,London,IN,Seller,Generated
+723f29ed-54a5-4cd0-83af-7652873c8383,Owner 9719,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+d09d3f8a-bf48-4283-9789-357147adce4d,Owner 7518,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+1da524fe-3823-4cfe-b881-4f3db8a4812e,Owner 1304,+91XXXXXXXXXX,,London,IN,Seller,Generated
+245f1f07-fb73-472a-b6bd-bb77b23997f3,Owner 9988,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+3ffbdda7-e0ab-4fe6-b8da-2cb918523ba3,Owner 5576,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+2d795a9d-4558-4835-abbc-c8c6643da10c,Owner 1663,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4c8fa3ad-0ab4-4169-ac63-612cdef896ed,Owner 8619,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+e015fda8-9d7c-46b6-a650-dd23d887fa22,Owner 8877,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8538778a-5d5f-4b09-85d1-0c46b5883ae7,Owner 2754,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+28fd401f-59f6-49f6-aab5-46ddc8a0134b,Owner 5043,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+6ba51eb6-e6bf-4e88-b5d9-777b893aeffc,Owner 1496,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8ea6fe46-4b3b-4adf-b8bf-f910a140529d,Owner 3780,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+aaedbecc-b974-4360-a396-c467e11c602c,Owner 5129,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4e1dfdb3-9392-406d-b646-fb273e58f51b,Owner 9502,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5955bcf3-5b67-410d-bff8-4a48109bccdc,Owner 5474,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+51667327-dbd6-4a81-adc9-603f413cf088,Owner 5093,+91XXXXXXXXXX,,London,IN,Seller,Generated
+ea8d3add-fcb8-47aa-a982-60dd3d162a74,Owner 9990,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+5ce7e845-0389-4056-94eb-788f794bb9eb,Owner 9472,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5aedf10a-3126-4bfa-bc89-6514d599a760,Owner 801,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+bc799cca-cd27-4dbd-a255-4b82e39a0b69,Owner 9683,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+144b7407-6534-4599-9359-1311c40839f4,Owner 1522,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b68e53b8-1dac-4ff3-9134-bfbf14358b18,Owner 4284,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+16739e37-4673-4bde-848b-a6efa117153e,Owner 8369,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+abedc0e2-2d99-4ced-a8e7-ac97ebcd1988,Owner 1648,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+a442c451-5b8b-4db0-bed8-a0842f15fbce,Owner 2138,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+1c95528a-604c-4c5c-8c6c-ad45a5ed165f,Owner 7659,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+f9682bc7-488a-44ee-8d5b-4664380739ce,Owner 3171,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+1868b20c-96d8-45df-a5d2-ab15d7fd341c,Owner 212,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+c75e9688-df02-44f9-a2c7-a221c8af6754,Owner 5306,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+247d0a78-e949-4204-b77b-6847e64b5455,Owner 2984,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+2da8a482-3a11-4a9e-8924-09c6932b85e7,Owner 1095,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+bb1d9c03-e892-416a-a2a7-cbace7c4579d,Owner 6559,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+e2a70176-4042-437c-83a3-39faa1fd9022,Owner 6684,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+b34894a0-ef20-40dd-ac10-a6cf4d6c176e,Owner 4847,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+4f59aa0a-f58a-4c5c-8a74-6931b31079ee,Owner 3313,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+3853d8ac-0ab9-4d55-9286-fc497e956674,Owner 7228,+91XXXXXXXXXX,,London,IN,Seller,Generated
+7dd13f2a-763e-40a2-b7a3-5097d09db3e8,Owner 3182,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+70887903-5d34-4322-b30c-49c9070f5e0f,Owner 8283,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+a9bed589-2d7c-4486-bc06-4bdb8d7b9b6d,Owner 546,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+153c2758-eee1-46f2-8bce-1ee6b675d85a,Owner 7042,+91XXXXXXXXXX,,London,IN,Seller,Generated
+617f77e6-229d-4b3d-9b7e-e5f7982c4b5e,Owner 6827,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+74bd008d-8134-47fb-825c-9d4472810488,Owner 4063,+91XXXXXXXXXX,,London,IN,Seller,Generated
+74425fe4-866a-4a15-87a0-55fca5148994,Owner 265,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+3336f0f3-fec1-4af0-83c1-3c86b7871610,Owner 3008,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4e44d10d-dafa-412d-9e8b-d74c8c254f48,Owner 7909,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+bbb59987-7c23-48a5-819e-13d829c8698a,Owner 8109,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+09275263-01cd-42fa-bbe7-c278fd5d2a7a,Owner 310,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+91291870-b9c0-49e2-91c5-805727b893b6,Owner 1373,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4b09a29d-8a30-4bc2-a739-837d6073e57e,Owner 5679,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+f8277241-853d-40a3-8e0c-f2e198b1f7f6,Owner 8112,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+6fc649bb-50c7-431b-a466-0ba02e8fdab0,Owner 6269,+91XXXXXXXXXX,,London,IN,Seller,Generated
+02595a73-0049-441e-b47b-baad63518492,Owner 6990,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+83f59649-68da-4394-844f-4459d10b4d7f,Owner 8640,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+fe75467b-287c-41c9-968b-8f38a807b35f,Owner 7954,+91XXXXXXXXXX,,London,IN,Seller,Generated
+923d3216-2cf1-4a1a-a123-35cb2dd44132,Owner 2680,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+dc17066f-1744-44a5-82fe-e4dc44adbdde,Owner 6803,+91XXXXXXXXXX,,London,IN,Seller,Generated
+d3b99ecb-2f5c-47b5-9dac-1b984bc9441a,Owner 1035,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+13baf446-3e54-4eea-9575-38c30fd994cf,Owner 8447,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+569c576b-1641-42f8-81e6-8529d5ba1899,Owner 6527,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+f29a1bd9-b05d-4e38-8e77-b4545078c2af,Owner 1704,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6a22a0c6-30b5-4cda-97cc-f9b5f4d969f9,Owner 3815,+91XXXXXXXXXX,,London,IN,Seller,Generated
+a1a296f9-ec20-457c-a7e5-1085ae83f049,Owner 4849,+91XXXXXXXXXX,,London,IN,Seller,Generated
+ea5de62e-fa81-4621-b79e-25fde4890868,Owner 9989,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+27e54a42-c95d-42b5-bfd2-f754a873768a,Owner 897,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b31f8697-57ca-43f3-810e-c6db342bc3cb,Owner 3188,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+aeb77012-9b20-4628-a148-4195683b2112,Owner 982,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b02e6648-3a4f-4640-8bc9-ddf61fd340f1,Owner 8335,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+f810e7e8-fcbc-4c3b-8418-3a2b202611ee,Owner 1454,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+7944f54e-d5d7-4c9b-a7a2-36670b32770a,Owner 2964,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+8fdac1cd-6ebf-4079-9908-f28bc85d1bd1,Owner 9635,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+014a4f08-2ec8-489b-aa80-76caad09aa53,Owner 6471,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+331f0c9c-bc0c-42cb-84d2-40f32d5e2d5e,Owner 2831,+91XXXXXXXXXX,,London,IN,Seller,Generated
+4e58abe8-6f58-4904-8a93-ca5fe21cc84f,Owner 4995,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+dc02cea1-55db-424f-a15c-9603cefc8a56,Owner 4615,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b2b96922-1bbf-4e15-8415-bea9c075ba61,Owner 2314,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b1cd9a37-f3ce-4722-b6b7-0fc9fe0d68c6,Owner 3109,+91XXXXXXXXXX,,London,IN,Seller,Generated
+89ddf83a-4045-49dd-a4f9-761f00ffaa16,Owner 737,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+bf63a8e4-e548-4a89-a380-4cf5dad030fb,Owner 6252,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+f98c61cf-b8c8-4aa0-8c7d-00207b842b30,Owner 443,+91XXXXXXXXXX,,London,IN,Seller,Generated
+68aca438-807c-4ec7-9081-fff2bfbec0f5,Owner 5804,+91XXXXXXXXXX,,London,IN,Seller,Generated
+704e874f-e744-4cfc-9661-ecf6473e3a9a,Owner 4405,+91XXXXXXXXXX,,London,IN,Seller,Generated
+d40a7b95-ea1c-4bdf-a0ca-15fca9e6d391,Owner 3679,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c6a82d27-2dc2-41e2-ac65-3fb90969078c,Owner 1734,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d61dfaf9-0165-4c94-ba19-9f640fa7bc59,Owner 8450,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+3c510a69-cbf5-45e9-b5c2-955a0a3a0f12,Owner 991,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+2daac565-4e7a-4e10-9c55-ac3e7ed167d8,Owner 3646,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+5bcef9f1-29e0-4037-a346-91ceb7a9da1d,Owner 6511,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+d2065387-dbfb-4c59-a284-9803e64b360b,Owner 5124,+91XXXXXXXXXX,,London,IN,Seller,Generated
+eac918e7-3aba-4d98-81e3-bdcc94e5594f,Owner 5080,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+16a45566-1ae4-48ba-b25e-beec622e6157,Owner 5279,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+f6b97ccb-43e8-45e5-93f4-fec9ea463911,Owner 1329,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+8fb496a1-55b0-480e-915d-13f0dcaf80c6,Owner 8973,+91XXXXXXXXXX,,London,IN,Seller,Generated
+cdf310da-59f5-4593-a64f-0ae314c822ab,Owner 7409,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+f8d785ad-eeab-4688-9595-2ff549a3bdcd,Owner 8476,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+1251499d-dc41-49e6-9648-04dcc1ab3a33,Owner 9084,+91XXXXXXXXXX,,London,IN,Seller,Generated
+a494b7d9-a650-4239-93f6-9b91508669f8,Owner 6713,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b3e73d06-70b5-4d9b-8cd4-357a0e0f9094,Owner 8977,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+26b86de2-68b3-48a8-be45-ca0c01dafed5,Owner 9917,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4ce09249-16d2-4860-a80c-5a31d38e2d1e,Owner 7900,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+4197e7ad-e61b-4ef0-8b0c-d01a7c8aca83,Owner 7035,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8fbf8f27-8148-4396-b634-6b8ef83e3585,Owner 1036,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+256aea84-4f77-42c3-bd49-cc7f89f8463a,Owner 6009,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+b2f4a486-7461-4bc4-bb28-2582c5c733f8,Owner 9408,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+9b6165e5-1fe2-4fb2-b6e1-233bd25ffa84,Owner 866,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+9cd0b23c-3ed5-4444-85eb-f2d709406c1e,Owner 9567,+91XXXXXXXXXX,,London,IN,Seller,Generated
+2a15a73c-bbe4-4079-b7b2-a7b959976482,Owner 5114,+91XXXXXXXXXX,,London,IN,Seller,Generated
+e5f02add-4339-4554-b6dc-66dfdb4f9b3b,Owner 2518,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c88fb6e4-5066-41b7-b45e-987507fab4bf,Owner 6547,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+19527fa3-9aaf-43be-874f-40376184e734,Owner 1703,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+e28c2ea2-8bb0-43a6-b39a-cd1b1ff3c644,Owner 6855,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+ce2327ea-ddf2-4f37-8dfd-a87e62ff492a,Owner 803,+91XXXXXXXXXX,,London,IN,Seller,Generated
+b656cb40-e5ee-4fba-9db9-b940c78c6305,Owner 6522,+91XXXXXXXXXX,,London,IN,Seller,Generated
+6269ffe9-0d6e-465b-aa9f-4ebeaf69a49a,Owner 7565,+91XXXXXXXXXX,,London,IN,Seller,Generated
+19447bf0-45d1-4607-9680-2018fd4a5fca,Owner 779,+91XXXXXXXXXX,,London,IN,Seller,Generated
+5ffab807-a346-440f-aff5-c06fe4dd758c,Owner 3518,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+eec67529-1860-4ee2-9e7c-580b8af7b7b7,Owner 6910,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b5accea8-3486-423e-a0cc-ade843b329e6,Owner 547,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+fe61321c-6eec-4c78-a976-69ac1aeb1486,Owner 4447,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+b26f9534-8f44-48b5-b243-af25b65e73e6,Owner 1195,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+722ad0fe-a6d0-44ca-8cd0-85333a715c01,Owner 9188,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+12efee63-4bb1-41e8-917a-af5d9d3a6bbb,Owner 865,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+02123592-c95c-4283-a394-06c98f41fad2,Owner 773,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+91e232e9-b54b-4393-86ec-b5e8a1e5d805,Owner 4969,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8f323881-817a-4872-8b0a-d4117e7e0724,Owner 7597,+91XXXXXXXXXX,,London,IN,Seller,Generated
+6db352bf-dff2-4cb4-8282-1e723e0198dd,Owner 722,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8398f3cf-b0ed-4824-a27e-b5c4a8a0cf47,Owner 3935,+91XXXXXXXXXX,,London,IN,Seller,Generated
+b2acb92f-e644-4ed3-b446-f878e6c5d9de,Owner 8843,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+ff1cfe66-41d5-4d6d-9d38-58f1c8a6eaeb,Owner 500,+91XXXXXXXXXX,,London,IN,Seller,Generated
+39c0e572-8619-4671-8b5b-faf879205817,Owner 7813,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8e587ddd-2d94-45cb-887c-ac86bcc5dfd0,Owner 5092,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+1377630c-2afd-4461-a587-440587f1e5f8,Owner 9319,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+ea848c5e-9ec8-4817-b2f6-84b4f50b3ed0,Owner 5030,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+c168ed06-f3f8-4db6-9c8c-6f6043eb14f3,Owner 604,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+abe0a746-6de7-4e2a-808c-d09ff865fa04,Owner 2278,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+28bdd67a-59f2-4275-b8d5-97723f38ec99,Owner 4421,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+03478866-cb01-4c11-b078-9462b04d652b,Owner 5389,+91XXXXXXXXXX,,London,IN,Seller,Generated
+27236dad-f6dc-4136-9031-85867be66fa8,Owner 832,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+796d58df-97da-4ca2-9661-5124701b83c4,Owner 8528,+91XXXXXXXXXX,,London,IN,Seller,Generated
+0e667a96-f773-465c-9b71-202951bbb069,Owner 2245,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c70ba7c6-84e7-44c1-8f1f-54293a9c5936,Owner 8827,+91XXXXXXXXXX,,London,IN,Seller,Generated
+f43b7393-4913-4053-835c-d4d2d7a14ef2,Owner 3396,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c6b22e5b-3942-4356-a9cd-c45b2f531402,Owner 9069,+91XXXXXXXXXX,,London,IN,Seller,Generated
+29a0ec5c-c362-4ee4-88c8-1232f14ae950,Owner 6740,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+00724fa2-754f-4011-963f-7639aebd3564,Owner 260,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+0d6aca97-2c8d-4cfc-80da-7a7cdfff07e6,Owner 7554,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+2c4ccd6e-dd41-4b1d-a6d3-282a033306bb,Owner 7629,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+5442280e-b25f-4352-a940-4263ae27accd,Owner 4097,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+fb005acf-ae8a-4597-8919-16f00b7d5cf8,Owner 4444,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+42860d8f-fd85-4339-adb4-c9e1e4eb6464,Owner 2225,+91XXXXXXXXXX,,London,IN,Seller,Generated
+ca085630-7f6b-4f70-9f07-6fc15e5cd4cc,Owner 2022,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+2fea8e00-31f0-4ae5-9eae-d357f0ab486c,Owner 2505,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d3c559db-89c1-4e7c-94bb-cb3732904d93,Owner 8097,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+5f8ae68b-4a03-423b-9c49-8f27acad5432,Owner 7108,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+75915d32-4637-4544-b715-81e6a5f30769,Owner 1740,+91XXXXXXXXXX,,London,IN,Seller,Generated
+f75a2076-7f46-4ad3-a480-3039bfdf4302,Owner 9244,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+176eb919-724a-4ea1-99ad-97a8307b44e8,Owner 2566,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+f2ec2af4-ab64-4fdb-a1c3-770fb08ee963,Owner 7322,+91XXXXXXXXXX,,London,IN,Seller,Generated
+25d20101-4c80-4d06-8e91-fcfd1af9867b,Owner 5874,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+a6565791-e217-479d-ab4a-32364844c604,Owner 9488,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+605e05ec-7cda-453f-83e6-1244ac1cfa86,Owner 5085,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+46a39d56-acad-4db2-8888-b0d585e328ba,Owner 1371,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8ffdd15b-dd6c-499a-822f-c161ac4d7f14,Owner 8779,+91XXXXXXXXXX,,London,IN,Seller,Generated
+f4e7a0bd-2858-4151-b4ba-b97c209ec1b7,Owner 3640,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+693943f7-93d5-4793-ba07-39c883405ac0,Owner 7943,+91XXXXXXXXXX,,London,IN,Seller,Generated
+96f5e76f-60f4-43ef-9020-5f5d8f71ad2e,Owner 4569,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+e0397f66-e50a-4272-be0f-68eb5b32d5b0,Owner 7004,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+91293500-c8c8-40e5-a00e-9c16c26c8a67,Owner 398,+91XXXXXXXXXX,,London,IN,Seller,Generated
+c51744c3-2a8f-4302-a0c2-220077ac05b0,Owner 8986,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+c041dcb8-de90-4c83-b7e5-7bfaeba50ad6,Owner 5341,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+e3d70e6a-1ece-4cd5-8811-258b5e4fac41,Owner 7485,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+4549e268-9401-49f6-b497-6cba52cb970f,Owner 7133,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+900e3172-7f46-4bf6-bf76-c059b352fba2,Owner 6288,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+866239af-c2b6-4922-8f8e-19746149f109,Owner 8532,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+0c40e8ef-3965-4144-a38c-6776e9191a8b,Owner 9973,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+cd7defcb-1300-44f0-82cb-7d9a935ed43e,Owner 8439,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+90445dad-a956-43f6-ad91-2d844ad7b724,Owner 3221,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b5307323-960b-4ef2-81ea-547acda462c6,Owner 8120,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+05f2f2d6-9014-485f-b6ea-6866d08fe6fa,Owner 7530,+91XXXXXXXXXX,,London,IN,Seller,Generated
+3fbd3d7c-8a0d-475b-90c3-f7c6a8abb900,Owner 2995,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+1f729311-70ed-46bb-a42e-4626be93bba5,Owner 2221,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6a00c951-1e1f-42ee-8734-926e11806908,Owner 5515,+91XXXXXXXXXX,,London,IN,Seller,Generated
+57ff9eea-a39a-41c6-99c5-034ee30c1608,Owner 3876,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+7846ded9-bfea-40ea-9ce6-cc6179863785,Owner 6376,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+c1b8cd1a-6c80-4bc1-88ed-9960e267f224,Owner 621,+91XXXXXXXXXX,,London,IN,Seller,Generated
+04e74626-af39-4faf-a48a-280d9cd8e701,Owner 1307,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+b83c0694-8c9e-41c8-9185-3b6b36e69b6b,Owner 8737,+91XXXXXXXXXX,,London,IN,Seller,Generated
+e9c2ac41-f94a-412d-b8b2-c3954da07df8,Owner 3230,+91XXXXXXXXXX,,London,IN,Seller,Generated
+e264c985-0dc9-4859-9958-3f12ede32c7d,Owner 7937,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+a28e9cfa-6eb4-4b97-84eb-440a37e204c7,Owner 4424,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8aa50afc-a8eb-4fa7-8212-eff6da640f35,Owner 4828,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+a3c83ea0-592d-4e67-b665-0bc06d0cc990,Owner 8104,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6e23ece8-28fc-4213-97f5-6eb24865bb5d,Owner 8394,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+c37f0c31-92e4-4ba3-ba2d-e74e82b62ae7,Owner 1215,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+c13394d5-0394-4324-9ca0-fb733d68821b,Owner 1886,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+5a7e9333-71e0-4a79-ab83-2481d0cc8e92,Owner 7123,+91XXXXXXXXXX,,London,IN,Seller,Generated
+21ca14b0-87d8-4ee1-9381-85976de94007,Owner 4397,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+82f5c035-626f-44a3-8ffc-8ea1ce1cac05,Owner 9591,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b07dac23-3ca2-4965-9f6b-3f2ba0f86a6f,Owner 9639,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+33ce06ed-f2c2-43b4-86b9-9eb44f54fda2,Owner 2311,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+f74034f1-3be3-439c-8ca1-da1d7518b9b7,Owner 7007,+91XXXXXXXXXX,,London,IN,Seller,Generated
+87d3bf4a-6790-4841-b8d3-da3ac7110681,Owner 595,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+186df7d0-1237-4406-b618-4d192992dbce,Owner 4505,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6fcf8360-c086-4cdf-9d50-c40b0b89d0b1,Owner 5908,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+00134cb3-a05f-4873-90ed-1c0ddc3ad159,Owner 4466,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+48b54886-b910-4f13-8107-0927e6d7d340,Owner 4946,+91XXXXXXXXXX,,London,IN,Seller,Generated
+36c340bf-564c-47f9-8362-2d095b3aa6c9,Owner 6744,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+fee52baa-9974-4c18-9ed8-7b72a8e5d5d0,Owner 969,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+749854f2-e140-4db1-bf91-8f600e8ea76c,Owner 228,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+2d9d00cb-cb57-42c5-ad95-2921f9d305c6,Owner 2268,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+f7c54b71-d3ea-454d-a366-1bb414b882c8,Owner 8707,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+fb916e9f-aa2e-43b4-8f4a-2e4a493b2105,Owner 5857,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+5244b1ee-2cbf-4a1f-af13-6346b6348ff8,Owner 2766,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+d9fb4bce-e417-4b2c-9fef-ecd3854d5e2b,Owner 1621,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+9b1ff1cb-a722-4122-b761-888328a96c05,Owner 9393,+91XXXXXXXXXX,,London,IN,Seller,Generated
+3860a17a-02ab-481a-8615-61d2879063dc,Owner 7413,+91XXXXXXXXXX,,London,IN,Seller,Generated
+9c4460c5-8b79-40df-9333-fe04834ca83a,Owner 6289,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+7f290140-a1ba-4abc-b0a6-d2d6b470560a,Owner 1517,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+71c023c2-a573-4402-913b-eca3770b300c,Owner 4839,+91XXXXXXXXXX,,London,IN,Seller,Generated
+aea4c60f-a829-47a1-8057-f1d340cc8f2f,Owner 1337,+91XXXXXXXXXX,,London,IN,Seller,Generated
+ddf2de79-6f52-4d99-873f-79b6d1f86362,Owner 8660,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+a20b9293-a8ba-4a3b-8cbe-d3c44742a3c8,Owner 8451,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+802bd0ee-e119-4b70-bf01-0203665a0541,Owner 4555,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+0ec4b28a-db33-4909-b61a-f693c720e6e8,Owner 1574,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+d97b263b-12d3-4dcd-811d-ebec0b62a92a,Owner 3507,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+75284602-48b4-43e4-8150-4f1c73c0189a,Owner 8279,+91XXXXXXXXXX,,London,IN,Seller,Generated
+7f9cfc5a-d1f1-4f7d-ad99-a44cc016d781,Owner 6306,+91XXXXXXXXXX,,London,IN,Seller,Generated
+ebfa96df-8b83-46e3-8694-83c30d02a368,Owner 833,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+9138e445-d81e-4295-b9ab-117deb9a07b6,Owner 2538,+91XXXXXXXXXX,,London,IN,Seller,Generated
+f66b2d36-ce04-42ca-a004-6d05f6efa6d5,Owner 9985,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+497fb4ea-a9ea-4811-aff6-5a4be7c1ba8c,Owner 1596,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+3f0c63a0-6044-4faf-a7fd-b85f919d014d,Owner 4749,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+cbbf4f57-9379-4576-872b-d61f9e412932,Owner 2250,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+365a9c1b-068f-4521-a596-01c622b8cf0c,Owner 4835,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+942b8f2e-b65c-4e50-a72d-840f01c9b943,Owner 6089,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+8a4e8530-b4b9-49b9-9fd9-51a2dd5bc69e,Owner 7922,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+f21a76c1-5804-4ba6-b43e-c173eae6102b,Owner 6517,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5a98fdba-f845-4e59-8037-13b1fa094701,Owner 3048,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+3cbd3441-394d-4fd6-901b-7fb6dd34aad9,Owner 903,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+f919f645-088c-4d0b-a51a-f9d9bc9ec8c5,Owner 452,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+7a4d7f5c-7b14-48d8-8ffe-250998e921e1,Owner 80,+91XXXXXXXXXX,,London,IN,Seller,Generated
+fa2373c1-0037-4280-929e-eea8498da4da,Owner 9038,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+2b442d58-d596-479c-b8e3-951a4d412eb2,Owner 3281,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+0fd72f06-09ed-467e-a5a1-93f40ddc2895,Owner 6215,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+f0d6b196-1d31-47fc-a69e-464c18ced7f2,Owner 1974,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+a7933001-eebc-4496-a97e-fffa3c55ebfe,Owner 9076,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+ff8b1de3-76f2-4c9e-82a4-edbf129929ee,Owner 6892,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+944aece6-8f92-4d9c-a30c-f8b5894ce57b,Owner 5754,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+731f2f69-c746-4727-949a-6e5f9425b4d0,Owner 4157,+91XXXXXXXXXX,,London,IN,Seller,Generated
+84bf68c5-7495-40fe-b5f6-7f028f34a56f,Owner 7712,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+fd161fb1-81bf-4e72-934c-7ad8ea850063,Owner 1071,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+346d7ef4-da2c-4c10-931a-866c5a96bfce,Owner 1024,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+2c6fbcad-4e7b-4570-a592-11b30b51344e,Owner 4844,+91XXXXXXXXXX,,London,IN,Seller,Generated
+379afb49-6c9a-444a-bf7d-19cb324f3d73,Owner 786,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+1cb772e5-13bc-4132-859d-e11d344b5686,Owner 3009,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+50ec4034-92f2-479b-aa66-2a09d61c366d,Owner 5981,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+7410e272-45a5-4fa2-985b-30c84ca63a6d,Owner 5826,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+210de351-cd2e-423b-9bec-7fa9a2201ccf,Owner 9075,+91XXXXXXXXXX,,London,IN,Seller,Generated
+fd71b95d-2b7f-4959-a64c-b3e55c8aac46,Owner 3114,+91XXXXXXXXXX,,London,IN,Seller,Generated
+ff544cc2-4a84-4252-8860-740d4689f8e1,Owner 5371,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+ec877f6b-45ab-4a78-9ca7-078703f3d7a9,Owner 8989,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+001c51c9-2c01-4263-bbfe-38cb6c46ff54,Owner 9077,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+d01a1385-2753-4088-b2b3-6c1774458a9e,Owner 4666,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d3d2a341-cce0-476c-a533-7afb3c5f7918,Owner 9023,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+9cdc65bd-2b81-4e4f-9ff7-d13a53115a59,Owner 2805,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+eea8f672-b24c-4040-95ea-602ad429abda,Owner 2844,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+ed9af671-d102-41d9-9e8e-f32ce3a710ee,Owner 1903,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+537c43d2-5ecf-4eff-a5aa-2683195f8629,Owner 4902,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+57eeac19-aad5-4677-93e2-fccf61fbe732,Owner 9658,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+be8769a2-9e3d-4ba8-ba21-f936fe93e86c,Owner 3439,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+bd421aae-732e-422e-aedf-c35d4c591c42,Owner 1529,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6c231b0f-f845-47f7-ae8b-b7caa4ab0e0d,Owner 1495,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+0e73818a-bd47-4708-9896-e5d8a5d577f4,Owner 3049,+91XXXXXXXXXX,,London,IN,Seller,Generated
+8b9385b7-667e-41e4-a8f3-22607ff0f94a,Owner 6509,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+11ea7079-f21b-4edc-9b9b-de09979827fc,Owner 4496,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5627b361-b5a4-4e6f-8f03-e2576bcda56e,Owner 4951,+91XXXXXXXXXX,,London,IN,Seller,Generated
+16de78ab-7071-4f13-8d03-43d16b2dbe3d,Owner 2227,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+ab36ecdf-326b-4e52-a141-ed4cbfa08cf1,Owner 122,+91XXXXXXXXXX,,London,IN,Seller,Generated
+c5badfb9-8733-4167-a97a-cc8a7638eb15,Owner 7621,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+8ebbf306-7e0f-4593-9298-c86a26edf013,Owner 7375,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+4e5a2e9a-2b0a-4fc0-a7d4-d5442ae04b3b,Owner 9829,+91XXXXXXXXXX,,London,IN,Seller,Generated
+adfa66b7-00e2-4a7d-a2b7-57f6d1d786b9,Owner 4659,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+fbb78b32-30e4-40eb-a9e5-ed6aba05c294,Owner 4333,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+ec6a941e-0461-4ca7-bc0a-2aa610b00600,Owner 2859,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+1c6d850c-053f-4d33-9c94-9c668d5d47c8,Owner 8592,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+ae96a3f0-5eda-4763-90b3-bc935d447a3f,Owner 6638,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+1bc3870a-54f2-4270-a396-0387b30c7d52,Owner 5207,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+82b603bf-c0d8-4456-80cc-9ab9a7cebbef,Owner 7210,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+f49fb19d-c3c4-4f16-85df-19da025f874a,Owner 2981,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+157f1b69-d287-428d-a546-8dc6e4800c5a,Owner 1979,+91XXXXXXXXXX,,London,IN,Seller,Generated
+66bddffb-79d7-4ffc-87ac-9115c7013d8c,Owner 9333,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+163fbc89-0b23-474c-98d7-9aa9728305c6,Owner 4090,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+5fc4a616-88f5-4075-a63b-3356e20754c7,Owner 201,+91XXXXXXXXXX,,London,IN,Seller,Generated
+12a6aca9-5d53-4ad0-9097-7b14d5ec81bf,Owner 1295,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+bfdc5460-e549-4da4-b7de-4b02e708c537,Owner 4665,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+abe16f93-f26f-4f7c-b21c-197e6b7555b9,Owner 794,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+e7e86366-32d9-48f2-bd73-d36ead64cf15,Owner 9164,+91XXXXXXXXXX,,London,IN,Seller,Generated
+eb671af2-4f66-4139-b421-d164d94a4003,Owner 949,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+3a7758cc-90bc-4d78-9c9c-0375211de5f0,Owner 593,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+9eb08e55-5a70-4cc1-a833-eee3c8113f0e,Owner 224,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+550d67b9-37ab-4ae5-bd5b-d66ee4575a64,Owner 9860,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+1b1fcf1e-1abc-4245-be99-74da4fdb2ce0,Owner 1347,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+3518f2a7-c44f-4427-80c3-d038cce98bc4,Owner 8106,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+4d54400f-b4bf-4690-b034-e387cd2cd205,Owner 1508,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+3ff243c2-9680-451e-9ef3-7c35a1a83de9,Owner 3944,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+68a8bddd-8213-4fb8-9b7e-4b958e4a50b8,Owner 8147,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+fb3264fa-6553-44cc-a390-a421aefc6be0,Owner 2447,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+26ae0886-864b-45b2-b5f9-bdde2827cb72,Owner 8943,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+292a2216-1fe9-4e09-aba5-e1d08e4268c4,Owner 5817,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+b1a298da-a2c4-4b94-9e88-8c2a73b6cec9,Owner 4880,+91XXXXXXXXXX,,London,IN,Seller,Generated
+be99b55b-e9df-4f92-b0fa-6e268fe059a3,Owner 4335,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+de39df28-5adc-48d4-98f9-62af840644f2,Owner 3498,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+4128fa00-af38-424c-a7ec-812501d8fd40,Owner 2607,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+a56f640d-4478-4297-a3c3-db80aaa6ebc1,Owner 4170,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+72e3add8-2e60-46d9-bf45-31354685af65,Owner 7275,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+77297c5c-f43f-441b-971e-7560391551d2,Owner 6782,+91XXXXXXXXXX,,London,IN,Seller,Generated
+a0c5b60a-e899-4c80-b003-274d4055b57f,Owner 7174,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+f66a3266-aa90-4259-845e-791c146a9b5b,Owner 913,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+384ca9a9-6495-4362-919e-6989c79abda5,Owner 7260,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+ded43aba-9d39-42bb-9042-b8f44325d132,Owner 8313,+91XXXXXXXXXX,,London,IN,Seller,Generated
+bc9322d0-fff8-4770-b7e2-055e8935caca,Owner 1997,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+483051e2-4805-435d-9804-5ae4dbb3bc9c,Owner 6089,+91XXXXXXXXXX,,London,IN,Seller,Generated
+4c0b0041-944d-40f9-8843-7232fba81220,Owner 4018,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+6a24a38d-752b-4ebb-8ecb-f2c7a544c526,Owner 4796,+91XXXXXXXXXX,,London,IN,Seller,Generated
+a88152da-60ee-4554-8e81-7341bb96f95d,Owner 4872,+91XXXXXXXXXX,,London,IN,Seller,Generated
+c7d029e0-420c-4853-9336-115c628558ae,Owner 5477,+91XXXXXXXXXX,,Mumbai,IN,Seller,Generated
+15d70653-bb5e-403a-a78c-052588da6426,Owner 5087,+91XXXXXXXXXX,,Delhi,IN,Seller,Generated
+d32c1669-60d4-4e75-b9b4-5bbdba5f0e24,Owner 516,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+08e15d4c-380d-41a5-a85b-08701723df5d,Owner 2774,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+40c4441c-e393-49d6-ba17-601bd3f89835,Owner 1879,+91XXXXXXXXXX,,London,IN,Seller,Generated
+98cb0823-623e-41b1-bd09-8d4b7f6dd87e,Owner 7381,+91XXXXXXXXXX,,New York,IN,Seller,Generated
+aa4e6ff3-0bfa-428a-8120-0bb7d65ec9bb,Owner 5325,+91XXXXXXXXXX,,London,IN,Seller,Generated
